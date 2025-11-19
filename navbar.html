@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clases Bootstrap - Navbar Explicado</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+        body { padding-top: 70px; }
+        .hero-section { background-color: #fff0f0; padding: 60px 0; text-align: center; }
+        .section-title { margin: 40px 0 20px 0; }
+        .example-box { margin-bottom: 40px; padding: 20px; background-color: #f8f9fa; border-radius: 0.5rem; }
+        code { background-color: #e9ecef; padding: 2px 4px; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <!-- Navbar Principal -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Clases Bootstrap</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" 
+                aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="./index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Clases</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Recursos</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Documentación</a></li>
+                            <li><a class="dropdown-item" href="#">Ejemplos</a></li>
+                            <li><a class="dropdown-item" href="#">Soporte</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+                </ul>
+
+                <!-- Formulario de búsqueda explicado -->
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Buscar..." aria-label="Buscar">
+                    <button class="btn btn-outline-light" type="submit">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <h1>Clase: Navbar</h1>
+            <p>Bootstrap permite crear Navbar responsivos, con enlaces, dropdowns y formularios integrados.</p>
+        </div>
+    </section>
+
+    <!-- Ejemplos de Navbar -->
+    <section class="container">
+        <h2 class="section-title">Ejemplos de Navbar</h2>
+
+        <!-- Navbar básica -->
+        <div class="example-box">
+            <h4>Navbar Básica</h4>
+            <nav class="navbar navbar-light bg-light">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">Navbar Light</a>
+                </div>
+            </nav>
+            <p>Esta es una navbar simple con solo el nombre del sitio.</p>
+        </div>
+
+        <!-- Navbar con enlaces y dropdown -->
+        <div class="example-box">
+            <h4>Navbar con Enlaces y Dropdown</h4>
+            <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">Navbar Dark</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarDarkExample" aria-controls="navbarDarkExample" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarDarkExample">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link active" href="#">Inicio</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#">Servicios</a></li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Más</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Opción 1</a></li>
+                                    <li><a class="dropdown-item" href="#">Opción 2</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                        <!-- Explicación del buscador -->
+                        <form class="d-flex" role="search">
+                            <input class="form-control me-2" type="search" placeholder="Buscar..." aria-label="Buscar">
+                            <button class="btn btn-outline-success" type="submit">Buscar</button>
+                        </form>
+                        <p style="margin-top: 10px; font-size: 0.9rem; color: #555;">
+                            <strong>Nota:</strong> Este buscador permite a los usuarios buscar contenido dentro del sitio. En este proyecto educativo, sirve como ejemplo visual.
+                        </p>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <!-- Navbar con colores -->
+        <div class="example-box">
+            <h4>Navbar con Colores</h4>
+            <nav class="navbar navbar-expand-lg navbar-light bg-warning">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">Navbar Warning</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarWarning" aria-controls="navbarWarning" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarWarning">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link active" href="#">Inicio</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#">Acerca</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+            <p>Navbar con diferentes colores de fondo y variantes.</p>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-light text-center text-lg-start mt-5">
+        <div class="text-center p-3" style="background-color: #e9ecef;">
+            © 2025 Clases Bootstrap | Creado por Angel Dante Marquez Rodriguez
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

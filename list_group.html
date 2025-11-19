@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clases Bootstrap - List Group</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <style>
+        body { padding-top: 70px; }
+        .hero-section { background-color: #ffe6e6; padding: 60px 0; text-align: center; }
+        .section-title { margin: 40px 0 20px 0; }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Clases Bootstrap</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" 
+                aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="./index.html">Inicio</a></li>
+                    <li class="nav-item dropdown">
+                        
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Básicos</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="containers.html">Containers</a></li>
+                            <li><a class="dropdown-item" href="tables.html">Tables</a></li>
+                            <li><a class="dropdown-item" href="images.html">Images</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Intermedios</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="buttons.html">Buttons</a></li>
+                            <li><a class="dropdown-item" href="badge.html">Badge</a></li>
+                            <li><a class="dropdown-item" href="progress.html">Progress</a></li>
+                            <li><a class="dropdown-item" href="list_group.html">List Group</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Avanzados</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="cards.html">Cards</a></li>
+                            <li><a class="dropdown-item" href="collapse.html">Collapse</a></li>
+                            <li><a class="dropdown-item" href="navbar.html">Navbar</a></li>
+                            <li><a class="dropdown-item" href="modals.html">Modals</a></li>
+                            <li><a class="dropdown-item" href="forms.html">Forms</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <h1>Clase: List Group</h1>
+            <p>Los List Groups permiten mostrar listas de elementos de manera ordenada y estilizada.</p>
+        </div>
+    </section>
+
+    <!-- Ejemplos de List Group -->
+    <section class="container">
+        <h2 class="section-title">Ejemplos de List Group</h2>
+
+        <!-- List Group básico -->
+        <div class="mb-4">
+            <h4>Lista Básica</h4>
+            <ul class="list-group">
+                <li class="list-group-item">Elemento 1</li>
+                <li class="list-group-item">Elemento 2</li>
+                <li class="list-group-item">Elemento 3</li>
+            </ul>
+        </div>
+
+        <!-- List Group con badges -->
+        <div class="mb-4">
+            <h4>Lista con Badges</h4>
+            <ul class="list-group">
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    Tarea 1
+                    <span class="badge bg-primary rounded-pill">4</span>
+                </li>
+                <li class="list-group-item d-flex justify-content-between align-items-center">
+                    Tarea 2
+                    <span class="badge bg-success rounded-pill">7</span>
+                </li>
+            </ul>
+        </div>
+
+        <!-- List Group con enlaces -->
+        <div class="mb-4">
+            <h4>Lista con Enlaces</h4>
+            <div class="list-group">
+                <a href="#" class="list-group-item list-group-item-action active" aria-current="true">
+                    Enlace activo
+                </a>
+                <a href="#" class="list-group-item list-group-item-action">Enlace 2</a>
+                <a href="#" class="list-group-item list-group-item-action">Enlace 3</a>
+            </div>
+        </div>
+
+        <!-- List Group con botones -->
+        <div class="mb-4">
+            <h4>Lista con Botones</h4>
+            <div class="list-group">
+                <button type="button" class="list-group-item list-group-item-action">Botón 1</button>
+                <button type="button" class="list-group-item list-group-item-action">Botón 2</button>
+                <button type="button" class="list-group-item list-group-item-action">Botón 3</button>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-light text-center text-lg-start mt-5">
+        <div class="text-center p-3" style="background-color: #e9ecef;">
+            © 2025 Clases Bootstrap | Creado por Angel Dante Marquez Rodriguez
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

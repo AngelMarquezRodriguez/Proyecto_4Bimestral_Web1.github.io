@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seguimiento de Clases - Bootstrap</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <style>
+        /* Estilo opcional para hacerlo más elegante */
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .hero {
+            background: linear-gradient(to right, #0d6efd, #6610f2);
+            color: white;
+            padding: 100px 0;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+        }
+
+        footer {
+            background: #212529;
+            color: #ccc;
+            padding: 25px 0;
+            text-align: center;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Mis Clases Bootstrap</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <!-- Sección Estructura -->
+                     <li class="nav-item"><a class="nav-link active" href="./index.html">Inicio</a></li>
+                    <li class="nav-item dropdown">
+                      
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Estructura</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="containers.html">Containers</a></li>
+                            <li><a class="dropdown-item" href="tables.html">Tables</a></li>
+                            <li><a class="dropdown-item" href="images.html">Images</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Sección Componentes -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Componentes</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="buttons.html">Buttons</a></li>
+                            <li><a class="dropdown-item" href="badge.html">Badges</a></li>
+                            <li><a class="dropdown-item" href="progress.html">Progress Bars</a></li>
+                            <li><a class="dropdown-item" href="list_group.html">List Group</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Sección Avanzado -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Avanzado</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="cards.html">Cards</a></li>
+                            <li><a class="dropdown-item" href="collapse.html">Collapse</a></li>
+                            <li><a class="dropdown-item" href="navbar.html">Navbar</a></li>
+                            <li><a class="dropdown-item" href="modals.html">Modals</a></li>
+                            <li><a class="dropdown-item" href="forms.html">Forms</a></li>
+                        </ul>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- HERO -->
+    <section class="hero text-center">
+        <div class="container">
+            <h1>Seguimiento de Mis Clases</h1>
+            <p class="lead mt-3">Proyecto diseñado con Bootstrap para documentar y practicar cada clase aprendida.</p>
+        </div>
+    </section>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <section class="container mt-5">
+
+        <h2 class="text-center mb-4">Temas Aprendidos</h2>
+
+        <div class="row g-4">
+
+            <!-- Card 1 -->
+            <div class="col-md-4">
+                <div class="card shadow-sm">
+                    <img src="./ima/descarga.png" class="card-img-top" alt="Containers">
+                    <div class="card-body">
+                        <h5 class="card-title">Containers</h5>
+                        <p class="card-text">Aprende cómo estructurar tu página con los diferentes tipos de containers.</p>
+                        <a href="containers.html" class="btn btn-primary">Ver ejemplo</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-4">
+                <div class="card shadow-sm">
+                    <img src="./ima/tables.jpeg" class="card-img-top" alt="Tables">
+                    <div class="card-body">
+                        <h5 class="card-title">Tables</h5>
+                        <p class="card-text">Domina las tablas responsivas y con estilos modernos.</p>
+                        <a href="tables.html" class="btn btn-primary">Ver ejemplo</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-md-4">
+                <div class="card shadow-sm">
+                    <img src="./ima/imges.jpeg" class="card-img-top" alt="Images">
+                    <div class="card-body">
+                        <h5 class="card-title">Images</h5>
+                        <p class="card-text">Aprende a manejar imágenes con clases como img-fluid y thumbnails.</p>
+                        <a href="images.html" class="btn btn-primary">Ver ejemplo</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Proyecto de aprendizaje con Bootstrap — 2025 - Angel Dante Marquez Rodriguez</p>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
